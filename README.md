@@ -48,8 +48,7 @@ Criar uma landing page para serviços de saúde com foco em:
 
 ## 🔗 Acesse o projeto
 
-
-
+https://kauanavs.github.io/dental-clinic-landing-page/
 
 ---
 
